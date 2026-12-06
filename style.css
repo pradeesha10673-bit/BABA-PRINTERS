@@ -915,3 +915,12 @@ button, input, textarea, select {
         padding: 9px 13px;
     }
 }
+
+.developer-credit {
+    font-size: 13px;
+    color: #d6b875;
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+    text-align: center;
+}
+
