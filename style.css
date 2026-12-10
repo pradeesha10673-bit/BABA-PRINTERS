@@ -978,3 +978,30 @@ button, input, textarea, select {
         padding: 10px 5px;
     }
 }
+/* FINAL NAVY BLUE FOOTER */
+
+.footer {
+    background: #08152f !important;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px 25px;
+    border-top: 3px solid #d9b66d;
+}
+
+.footer h2 span {
+    color: #d9b66d;
+}
+
+.footer p {
+    color: #ffffff;
+    line-height: 1.8;
+}
+
+.developer-credit {
+    color: #d9b66d !important;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.8;
+    text-align: center;
+    margin-top: 15px;
+}
