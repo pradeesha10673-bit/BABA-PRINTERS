@@ -923,4 +923,57 @@ button, input, textarea, select {
     letter-spacing: 0.5px;
     text-align: center;
 }
+/* DEVELOPER CREDIT FOOTER */
 
+.developer-credit {
+    text-align: center;
+    color: #f5d78e;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+    margin-top: 15px;
+    padding: 12px 15px;
+}
+
+.footer {
+    background: #650000;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 3px solid #d4af37;
+}
+
+.footer h2 {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.footer h2 span {
+    color: #d4af37;
+}
+
+.footer p {
+    margin: 10px 0;
+    line-height: 1.7;
+}
+
+.footer-line {
+    width: 80%;
+    height: 1px;
+    background: #d4af37;
+    margin: 20px auto;
+}
+
+@media (max-width: 600px) {
+    .developer-credit {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+
+    .footer h2 {
+        font-size: 22px;
+    }
+}
